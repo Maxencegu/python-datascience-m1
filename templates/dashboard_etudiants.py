@@ -895,7 +895,18 @@ def cycle_git(gh, depot, proprietaire, td, branches):
     sha = (pr.get("head") or {}).get("sha")
     if sha:
         runs = gh.api(f"repos/{depot}/commits/{sha}/check-runs") or {}
-        conclusions = [c.get("conclusion") for c in runs.get("check_runs", [])]
+        # Plusieurs branches peuvent partager le même SHA (ex. branche mal nommée
+        # puis recréée correctement). On garde uniquement le run le plus récent
+        # par nom de check pour éviter qu'un ancien run en échec d'une autre
+        # branche ne pollue la conclusion.
+        latest: dict[str, str] = {}
+        for c in runs.get("check_runs", []):
+            name = c.get("name") or ""
+            completed = c.get("completed_at") or ""
+            conclusion = c.get("conclusion") or ""
+            if name not in latest or completed > latest[name][0]:
+                latest[name] = (completed, conclusion)
+        conclusions = [v[1] for v in latest.values()]
         if conclusions:
             etat["checks"] = "success" if all(c == "success" for c in conclusions) else "failure"
     return etat
