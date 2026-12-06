@@ -25,7 +25,7 @@
 
 > [!NOTE]
 >
-> **Dernière mise à jour :** Août 2026
+> **Dernière mise à jour :** Décembre 2026
 
 ---
 
@@ -77,6 +77,8 @@ Les travaux pratiques sont réalisés avec **Google Colab**, les projets sont ve
 | TD6 | ✅ |
 | TD7 — Étude de cas + Mini-projet 1 | ✅ |
 | TD8 | ✅ |
+| TD9 — Rattrapage et quiz bilan | ✅ |
+| TD10 — Découpage, indexation et visualisation | ✅ |
 | Documentation | ⏳ |
 | Jeux de données | ✅ |
 | FAQ | ⏳ |
@@ -101,6 +103,8 @@ Les travaux pratiques sont réalisés avec **Google Colab**, les projets sont ve
 | TD06 | [Feuille de présence TD6](https://forms.gle/6is3TkqYgviTDRQMA) |
 | TD07 | [Feuille de présence TD7](https://forms.gle/8DqGDEdf2ggimTzx6) |
 | TD08 | [Feuille de présence TD8](https://forms.gle/X4S6x2ickHHd5Q9J9) |
+| TD09 | [Feuille de présence TD9](https://forms.gle/jbmKPNkagVPEiHAH7) |
+| TD10 | [Feuille de présence TD10](https://forms.gle/ASg6s8J4keQfDGrw8) |
 
 ---
 
@@ -165,8 +169,7 @@ Aucune installation de Python n'est nécessaire.
 
 Le cours est composé de :
 
-- **8 Travaux Dirigés** dont 1 séance dédiée à une étude de cas + mini-projet en binôme (TD7)
-- **1 séance de finalisation** (rattrapage des TD et des mini-projets)
+- **9 Travaux Dirigés** dont 1 séance dédiée à une étude de cas + mini-projet en binôme (TD7) et 1 séance de rattrapage + quiz bilan (TD9)
 - **1 Feuille de présence au début de chaque séance**
 - **1 Quiz à la fin de chaque séance** (sauf TD7)
 
@@ -191,7 +194,8 @@ Chaque séance dure **2 heures** (9 séances × 2h = 18h).
 | TD6 | Logique, flux de contrôle, filtrage et boucles |
 | TD7 | **Étude de cas + Mini-projet 1 en binôme** |
 | TD8 | Pandas : agrégation et transformation des données |
-| — | **Séance de finalisation et rattrapage** |
+| TD9 | **Rattrapage et quiz bilan** |
+| TD10 | Découpage, indexation et visualisation des DataFrames |
 
 ---
 
@@ -252,7 +256,7 @@ Chaque séance suit le même workflow.
 
 > **Pas d'examen final : l'évaluation est à 100 % en contrôle continu.**
 
-**Total : 330 points** sur les 8 TD.
+**Total : 390 points** sur les 10 TD.
 
 | TD | Présence | Notebook | Quiz | Mini-projet | Total |
 |----|:--------:|:--------:|:----:|:-----------:|:-----:|
@@ -264,7 +268,9 @@ Chaque séance suit le même workflow.
 | TD6 | 10 | 20 | 10 | — | **40** |
 | TD7 | 10 | 20 | — | 30 | **60** |
 | TD8 | 10 | 20 | 10 | — | **40** |
-| | | | | | **330** |
+| TD9 | 10 | — | 10 | — | **20** |
+| TD10 | 10 | 20 | 10 | — | **40** |
+| | | | | | **390** |
 
 Les points du notebook sont proportionnels au nombre de cellules correctes.
 
