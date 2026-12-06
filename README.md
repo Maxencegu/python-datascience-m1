@@ -257,11 +257,11 @@ Chaque séance suit le même workflow.
 
 > **TD7 — barème spécifique :** 10 pts présence + 20 pts étude de cas (en séance) + 30 pts mini-projet 1 (rendu à la maison) = **60 pts**. Pas de quiz.
 
-> **TD11 — barème spécifique :** 10 pts présence + 30 pts mini-projet 2 (rendu à la maison) = **40 pts**. Pas de quiz.
+> **TD11 — barème spécifique :** 10 pts présence + 20 pts code du projet + 30 pts quiz (10 questions × 3 pts, en présentiel) = **60 pts**.
 
 > **Pas d'examen final : l'évaluation est à 100 % en contrôle continu.**
 
-**Total : 450 points** sur les 11 TD.
+**Total : 470 points** sur les 11 TD.
 
 | TD | Présence | Notebook | Quiz | Mini-projet | Total |
 |----|:--------:|:--------:|:----:|:-----------:|:-----:|
@@ -275,8 +275,8 @@ Chaque séance suit le même workflow.
 | TD8 | 10 | 20 | 10 | — | **40** |
 | TD9 | 10 | — | 30 | — | **40** |
 | TD10 | 10 | 20 | 10 | — | **40** |
-| TD11 | 10 | — | — | 30 | **40** |
-| | | | | | **450** |
+| TD11 | 10 | 20 | 30 | — | **60** |
+| | | | | | **470** |
 
 Les points du notebook sont proportionnels au nombre de cellules correctes.
 
