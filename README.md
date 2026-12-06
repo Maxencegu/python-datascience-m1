@@ -256,7 +256,7 @@ Chaque séance suit le même workflow.
 
 > **Pas d'examen final : l'évaluation est à 100 % en contrôle continu.**
 
-**Total : 390 points** sur les 10 TD.
+**Total : 410 points** sur les 10 TD.
 
 | TD | Présence | Notebook | Quiz | Mini-projet | Total |
 |----|:--------:|:--------:|:----:|:-----------:|:-----:|
@@ -268,9 +268,9 @@ Chaque séance suit le même workflow.
 | TD6 | 10 | 20 | 10 | — | **40** |
 | TD7 | 10 | 20 | — | 30 | **60** |
 | TD8 | 10 | 20 | 10 | — | **40** |
-| TD9 | 10 | — | 10 | — | **20** |
+| TD9 | 10 | — | 30 | — | **40** |
 | TD10 | 10 | 20 | 10 | — | **40** |
-| | | | | | **390** |
+| | | | | | **410** |
 
 Les points du notebook sont proportionnels au nombre de cellules correctes.
 
