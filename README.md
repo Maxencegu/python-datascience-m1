@@ -79,6 +79,7 @@ Les travaux pratiques sont réalisés avec **Google Colab**, les projets sont ve
 | TD8 | ✅ |
 | TD9 — Rattrapage et quiz bilan | ✅ |
 | TD10 — Découpage, indexation et visualisation | ✅ |
+| TD11 — Mini-projet 2 | ✅ |
 | Documentation | ⏳ |
 | Jeux de données | ✅ |
 | FAQ | ⏳ |
@@ -105,6 +106,7 @@ Les travaux pratiques sont réalisés avec **Google Colab**, les projets sont ve
 | TD08 | [Feuille de présence TD8](https://forms.gle/X4S6x2ickHHd5Q9J9) |
 | TD09 | [Feuille de présence TD9](https://forms.gle/jbmKPNkagVPEiHAH7) |
 | TD10 | [Feuille de présence TD10](https://forms.gle/ASg6s8J4keQfDGrw8) |
+| TD11 | [Feuille de présence TD11](https://docs.google.com/spreadsheets/d/15D-Gyg_CJS9f8WzR8rkk1obiP3BVQTbmkae2tXIxy-M) |
 
 ---
 
@@ -196,6 +198,7 @@ Chaque séance dure **2 heures** (9 séances × 2h = 18h).
 | TD8 | Pandas : agrégation et transformation des données |
 | TD9 | **Rattrapage et quiz bilan** |
 | TD10 | Découpage, indexation et visualisation des DataFrames |
+| TD11 | **Mini-projet 2 — Analyse des scores SAT des écoles de NYC** |
 
 ---
 
@@ -254,9 +257,11 @@ Chaque séance suit le même workflow.
 
 > **TD7 — barème spécifique :** 10 pts présence + 20 pts étude de cas (en séance) + 30 pts mini-projet 1 (rendu à la maison) = **60 pts**. Pas de quiz.
 
+> **TD11 — barème spécifique :** 10 pts présence + 30 pts mini-projet 2 (rendu à la maison) = **40 pts**. Pas de quiz.
+
 > **Pas d'examen final : l'évaluation est à 100 % en contrôle continu.**
 
-**Total : 410 points** sur les 10 TD.
+**Total : 450 points** sur les 11 TD.
 
 | TD | Présence | Notebook | Quiz | Mini-projet | Total |
 |----|:--------:|:--------:|:----:|:-----------:|:-----:|
@@ -270,7 +275,8 @@ Chaque séance suit le même workflow.
 | TD8 | 10 | 20 | 10 | — | **40** |
 | TD9 | 10 | — | 30 | — | **40** |
 | TD10 | 10 | 20 | 10 | — | **40** |
-| | | | | | **410** |
+| TD11 | 10 | — | — | 30 | **40** |
+| | | | | | **450** |
 
 Les points du notebook sont proportionnels au nombre de cellules correctes.
 
