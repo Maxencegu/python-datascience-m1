@@ -1,4 +1,4 @@
-﻿# Byte-compiled / optimized / DLL files
+# Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
 *$py.class
@@ -79,7 +79,7 @@ target/
 .ipynb_checkpoints
 
 
-# Fichiers CSV tÃ©lÃ©chargÃ©s localement par les notebooks (ne pas committer)
+# Fichiers CSV téléchargés localement par les notebooks (ne pas committer)
 *.csv
 !datasets/*.csv
 
@@ -88,7 +88,7 @@ assignments/examen_final/
 
 
 
-# CorrigÃ©s (retirer la ligne correspondante le jour de la publication)
+# Corrigés (retirer la ligne correspondante le jour de la publication)
 assignments/td01_introduction_a_git/td01_correction.ipynb
 assignments/td02_introduction_aux_concepts_de_github/td02_correction.ipynb
 assignments/td03_bases_de_python/td03_correction.ipynb
@@ -239,8 +239,8 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# DonnÃ©es nominatives (feuilles de prÃ©sence, rÃ©ponses aux formulaires) â€” ne jamais publier
-rÃ©ponses/
+# Données nominatives (feuilles de présence, réponses aux formulaires) — ne jamais publier
+réponses/
 
 # Quiz enseignant (questions et reponses TD11) -- ne pas publier avant la seance
 assignments/td11_mp2_mini_projet/td11_quiz_questions.md
